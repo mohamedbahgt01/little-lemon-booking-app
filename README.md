@@ -68,3 +68,20 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# Little Lemon Booking App
+
+## Setup
+
+npm install
+
+npm start
+
+## Features
+
+- Booking Form
+- Validation
+- Responsive Design
+- React Components
+- Unit Tests
