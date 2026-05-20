@@ -1,7 +1,6 @@
 function BookingForm() {
   return (
     <section>
-      <h2>Book a Table</h2>
 
       <form>
         <label htmlFor="date">Choose Date</label>
